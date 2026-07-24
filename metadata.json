@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Studio Arabesque",
+  "description": "Premium Photography \u0026 Videography Studio",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
